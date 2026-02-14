@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txtanim"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WS Cubetech"
+        android:layout_centerInParent="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:textSize="40dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <Button
+        android:id="@+id/btnscale"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Scale"
+        android:textColor="@color/black"
+        android:layout_alignParentBottom="true"
+        android:ems="13">
+    </Button>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rotate"
+        android:textColor="@color/black"
+        android:layout_alignParentBottom="true"
+        android:layout_toRightOf="@id/btnscale"
+        android:id="@+id/btnrotate"
+        android:ems="13">
+    </Button>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Translate"
+        android:textColor="@color/black"
+        android:layout_toRightOf="@id/btnscale"
+        android:layout_above="@id/btnrotate"
+        android:id="@+id/btntranslate"
+        android:ems="13">
+    </Button>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Alpha"
+        android:textColor="@color/black"
+        android:layout_toLeftOf="@id/btntranslate"
+        android:layout_above="@id/btnscale"
+        android:id="@+id/btnalpha"
+        android:ems="13">
+    </Button>
+
+
+</RelativeLayout>
